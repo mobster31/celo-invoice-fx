@@ -1,0 +1,14 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "Celo Invoice FX",
+  "description": "A prototype for estimating the USDT funding needed for a cNGN invoice through Textile FX on Celo.",
+  "image": "https://raw.githubusercontent.com/mobster31/celo-invoice-fx/main/contest-logo.png",
+  "services": [
+    {
+      "name": "web",
+      "endpoint": "https://github.com/mobster31/celo-invoice-fx"
+    }
+  ],
+  "x402Support": false,
+  "active": false
+}
